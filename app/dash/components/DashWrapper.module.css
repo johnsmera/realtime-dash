@@ -1,0 +1,62 @@
+.main {
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  margin-bottom: 16px;
+}
+
+.statusRow {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statusDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--status-color, #6b7280);
+  box-shadow: 0 0 0 2px
+    color-mix(in srgb, var(--status-color, #6b7280) 35%, transparent);
+  transition: background-color 0.3s ease;
+}
+
+.statusText {
+  font-weight: 600;
+}
+
+.lastEvent {
+  margin-bottom: 16px;
+  color: #4b5563;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rowUpdated {
+  background-color: color-mix(in srgb, #22c55e 18%, transparent);
+  transition: background-color 0.45s ease;
+}
+
+.rowDefault {
+  background-color: transparent;
+  transition: background-color 0.45s ease;
+}
+
+.emptyCell {
+  padding: 24px;
+  text-align: center;
+  color: #6b7280;
+}

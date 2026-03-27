@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { MarketingMetric } from "../api/data/route";
+import type { MarketingMetric } from "@/domain/MarketingMetric";
 
 export const usePolling = (url: string, interval: number) => {
   const [data, setData] = useState<MarketingMetric[]>([]);
